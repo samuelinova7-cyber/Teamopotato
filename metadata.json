@@ -1,0 +1,6 @@
+{
+  "name": "Para a minha Babe, Nicole",
+  "description": "Um quiz romântico interativo em 25 etapas com lembranças especiais, pedido de perdão e agendamento de date personalizado para a Nicole.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
